@@ -1,0 +1,9 @@
+Item,Risks,Planned technique,Test case IDs,Status
+F1,R2,Decision table; negative API tests,,
+F2,R12,Decision table,,
+F3,R7,EP; BVA,,
+F4,R8,BVA; state transition,,
+F5,R6; R8; R9; R10,State transition; BVA; load test; accessibility checks,,
+F6,R2; R4; R9; R11,EP; BVA; decision table; load test,,
+F7,R5,State transition,,
+F8,R1; R2; R3; R4; R5; R10,Security tests; BVA; state transition; accessibility checks,,
